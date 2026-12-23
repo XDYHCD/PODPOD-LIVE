@@ -1,4 +1,4 @@
-# PODPOD LIVE · Lite
+# PODPOD LIVE · V3.5
 
 在演出现场选一款磁贴，为封面和碟心分别选图，翻看成品，再凭票取件。这个移动端交互原型用一个 HTML 文件演示从确认场次到领取的完整流程。
 
@@ -22,7 +22,8 @@
 
 | 日期 | 版本 | 主要变化 |
 | --- | --- | --- |
-| 2026-12-21 | Lite | 精简动效，切换选项时保留滚动位置 |
+| 2026-12-22 | [V3.5](https://github.com/XDYHCD/PODPOD-LIVE/archive/refs/heads/main.zip) | 增加场次切换，扫码和附近场馆均为模拟，更新滑动选款与撕票交互 |
+| 2026-12-21 | [Lite](https://github.com/XDYHCD/PODPOD-LIVE/archive/d54d9641ad08c54e42a90a32ff6cf6fcdd2f9239.zip) | 精简动效，切换选项时保留滚动位置 |
 | 2026-12-21 | [3D 初版](https://github.com/XDYHCD/PODPOD-LIVE/archive/1cce1983baece4b1ea1e4767aa5ce203db372753.zip) | 抽拉、单片、旋转和迷你唱机四款预览 |
 
 ## 许可
